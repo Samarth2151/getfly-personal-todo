@@ -179,16 +179,3 @@ Copy the relevant `.env.example` file to `.env` for local development. The examp
 | Variable | Example value | Purpose |
 | --- | --- | --- |
 | `VITE_API_URL` | `http://localhost:5000/api` | Base URL used by the Axios API client |
-
-## Live deployment and screenshots
-
-Deployment targets are reserved for the assignment submission. Replace these placeholders when the services are deployed.
-
-- **Vercel frontend URL:** Pending deployment
-- **Render backend URL:** Pending deployment
-
-### Application screenshots
-
-Add screenshots here after deployment (for example, the login screen, task workspace, and profile settings).
-
-<!-- Add screenshot links or images here after deployment. -->
